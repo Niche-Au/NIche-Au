@@ -1,6 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
-  <img src="assets/profile-banner-light.svg" alt="Abstract teal and indigo scientific-computing motif" width="1200" height="300">
+  <img src="assets/profile-banner.png" alt="Abstract teal and indigo scientific-computing motif" width="1200">
 </picture>
 
 # Jacobi Tu
