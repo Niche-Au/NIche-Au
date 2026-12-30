@@ -1,8 +1,15 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <img src="assets/profile-banner-light.svg" alt="Abstract teal and indigo scientific-computing motif" width="1200" height="300">
+</picture>
+
 # Jacobi Tu
 
 **AI · Scientific Computing · High-Performance Computing**
 
 My research focuses on the intersection of machine learning, GPU systems, and computational science. I develop efficient computational methods and open-source software to make accurate, large-scale scientific simulations more accessible to researchers.
+
+---
 
 ## Open-source research
 
